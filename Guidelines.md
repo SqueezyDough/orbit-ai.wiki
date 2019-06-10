@@ -34,6 +34,9 @@ To exit the vile VIM press `escape` and then type `:wq`.
 # JS guidelines
 We use es6 for our javascript. The app follows a MVC structure. 
 
+# Template engine
+We use handlebars as our template engine. 
+
 # CSS guidelines
 We use [BEM](http://getbem.com/introduction/) to organise our CSS code. In short BEM looks like this: 
 ```
@@ -53,8 +56,10 @@ CSS should also be written following a specific structure
 1. flex rules / display
 2. box positioning rules
 3. styling rules
+4. nesting other elements (nesting classes are not permitted)
+5. media / supports queries
 
 2 and 3 should be divided by background-color: <value>;
-
+Using id's are not permitted for styling purposes
 
 
