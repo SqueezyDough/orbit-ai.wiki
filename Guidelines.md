@@ -53,13 +53,34 @@ We use [BEM](http://getbem.com/introduction/) to organise our CSS code. In short
 ```
 
 CSS should also be written following a specific structure
-1. flex rules / display
-2. box positioning rules
-3. styling rules
-4. nesting other elements (nesting classes are not permitted)
-5. media / supports queries
+1. extends rules
+2. flex rules / display
+3. box positioning rules
+4. styling rules
+5. nesting other elements (nesting classes are not permitted)
+6. pseudo classes
+7. media / supports queries
 
-2 and 3 should be divided by background-color: <value>;
+2 and 3 should be divided by background-color: ...;
+
 Using id's are not permitted for styling purposes
 
+## example class
+```
+.btn--primary {
+	@extend .btn;
+	@extend .btn-transition;
+	margin-right: 3rem;
+	background-color: $black;
+	transition: all $baseTransition;
+
+	&:hover {
+		color: $watusi;
+	}
+
+	&::after {
+		@extend .icon--arrow-r !optional;
+	}
+}
+```
 
