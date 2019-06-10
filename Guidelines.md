@@ -31,3 +31,24 @@ git commit -m ":recycle: Refactor sync form"
 
 To exit the vile VIM press `escape` and then type `:wq`.
 
+# CSS guidelines
+We use [BEM](http://getbem.com/introduction/) to organise our CSS code. In short BEM looks like this: 
+```
+.block {
+  display: flex;
+}
+.block__element {
+  background-color: white;
+  color: red;
+}
+.block__element--modifier {
+  color: blue;
+}
+```
+
+CSS should also be written following a specific structure
+1. flex rules / display
+2. box positioning rules
+3. styling rules
+
+
