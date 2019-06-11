@@ -68,19 +68,19 @@ Using id's are not permitted for styling purposes
 ## example class
 ```
 .btn--primary {
-	@extend .btn;
-	@extend .btn-transition;
-	margin-right: 3rem;
-	background-color: $black;
-	transition: all $baseTransition;
+  @extend .btn;
+  @extend .btn-transition;
+  margin-right: 3rem;
+  background-color: $black;
+  transition: all $baseTransition;
 
-	&:hover {
-		color: $watusi;
-	}
+  &:hover {
+    color: $watusi;
+  }
 
-	&::after {
-		@extend .icon--arrow-r !optional;
-	}
+  &::after {
+    @extend .icon--arrow-r !optional;
+  }
 }
 ```
 
