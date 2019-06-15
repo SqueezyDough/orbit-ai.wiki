@@ -1,3 +1,6 @@
+### Hi Little Doughs!
+Please follow these guidelines when contributing to the project.
+
 # Git Guidelines
 ## Commits
 To commit a feature, you'll first have to create a branch from the master. When creating a new branch type the following command in the terminal:
