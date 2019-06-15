@@ -1,5 +1,5 @@
 ### Hi Little Doughs!
-Please follow these guidelines when contributing to the project.
+Please follow these guidelines when contributing to the project or the Squeezy one will not be pleased.
 
 # Git Guidelines
 ## Commits
@@ -86,4 +86,3 @@ Using id's are not permitted for styling purposes
   }
 }
 ```
-
