@@ -11,7 +11,7 @@ When working on your feature, try to commit regularly. To commit follow the foll
 
 `git commit -m "<prefixes your commit name>"`
 
-### Pefixes
+### Prefixes
 The commit message should complete this sentence: This commit will `<Your commit message>`.
 Commits should always contains prefixes. First, you type the corresponding gitmoji. To learn more about Gitmopji's visit the [Gitmoji](https://gitmoji.carloscuesta.me) page. Then type what the commit does using a strong keyword like Add, Fix, Remove, Refactor, etc. The first letter is the only character that must and will be uppercase. Then type what the commit does.
 
