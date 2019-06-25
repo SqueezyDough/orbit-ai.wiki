@@ -1,6 +1,7 @@
-# Orbit stores 2 different collections with data
+# Models
+Orbit stores 2 different collections with data
 
-## Ai
+### Ai
 * _id
 * SerialNumber (unique identifier)
 * Password
@@ -15,11 +16,14 @@
 * * Abilities
 * Orbits (id's to connected orbits)
 
-## Orbit
+### Orbit
 * _id
 * Owner id (The account that was created with this orbit)
 * Planets (The AI's that are matched with the owner)
 * Active connections (The account that are connected to this orbit)
 
+## Ethics
+* Passwords are stored encrypted which is in line with the law.
+* When exploring the universe, the AI id is never exposed. Instead the application works by visiting orbits. The application then looks for the corresponding owner to get its properties. 
 
 
