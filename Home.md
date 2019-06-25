@@ -12,4 +12,5 @@ Welcome to the orbit-ai wiki!
 6. [Application structure and methods](https://github.com/SqueezyDough/orbit-ai/wiki/Application-structure-and-methods)
 7. [Packages and tools](https://github.com/SqueezyDough/orbit-ai/wiki/Packages-and-tools)
 8. [My little workspace](https://github.com/SqueezyDough/orbit-ai/wiki/My-little-workspace)
-9. [Sources](https://github.com/SqueezyDough/orbit-ai/wiki/Sources)
+9. [Data Collection and ethics](https://github.com/SqueezyDough/orbit-ai/wiki/Data-collection-and-ethics)
+10. [Sources](https://github.com/SqueezyDough/orbit-ai/wiki/Sources)
