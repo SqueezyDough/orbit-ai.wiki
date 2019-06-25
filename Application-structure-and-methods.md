@@ -1,0 +1,10 @@
+# MVC
+This project uses a MVC pattern for its infrastructure. MVC is an abbreviation for Model, View, Controller. It helps to distinguish different logistical components. For example: Your model might define a product called 'Exceptional squeezable dough'. Your model defines all the different properties for this product. Like it being even more exceptionally squeezable! Your controller contains logistics like creating new exceptional squeezable doughs or updating existing ones (It talks to Mr. D. Base a lot!). It makes sure it handles the data and passes it to the view component. The view component now only has to present you an exceptionally exceptional squeezable dough. Much squeezy!
+
+MVC is a popular infrastructure because it provides modularity which makes it quite easy to maintain or to develop new features. 
+
+# Template engine
+I've researched different template engines and I've discovered some interesting differences. Pug for example is a peace of smelly brown coloured dough. Its syntax requires you to put a pipe symbol (|) at every blank line. My old teacher has taught me good programmers should be as lazy (as efficient) as possible, so thats a no go for me. EJS was recommended to newbies because its most like just regular HTML. While I don't have anything against Ejs in particular, the Handlebars syntax was something I've already got used to during my internship, so I went for that one. For my template engine I am using Express-Handlebars. Express-handlebars is simply an extended version. Some guy just got pissed he couldn't use layouts anymore and so he modified it so he could (There are some other differences as well, but I happen to just care about the layouts).
+
+# Sass
+Sass is a CSS-preprocessor which allows me to do multiple things. I use it mainly because it enables me to make my CSS modular, but I take advantage of some other features as well, like nesting and variables. I usually try to move away from nesting CSS since it makes my CSS less reusable. My BEM overlords discourage me from nesting because of that exact reason. However when defining media queries it comes in handy, because it makes my classes more concise. 
