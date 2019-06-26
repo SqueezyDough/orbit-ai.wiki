@@ -58,23 +58,24 @@ This algorithm presents this same idea. At first, the Ai only sees other Ais whi
 ## MoSCoW
 ### Must have
 * AIs must be able to synchronize their love.abstract module.
-* AIs must be able to import public and private data.
+* AIs must be able to add and update properties.
 * AIs must be able to view other AIs.
 * AIs must be able to connect with other AIs.
 * The app must filter possible connections based on matching properties.
 
 ### Should have
-* AIs should be able to see private data after they're connected.
 * AIs have sensitive data too! Their passwords should be hashed.
 * AIs should be able to GET a list of all active connections.
+* AI's should be able to visit newer accounts
 
 ### Could have 
 * The app could change its color palet dynamically based on an active or inactive connection.
-* Previously established connection could be terminated.
+* Previously established connections could be viewed and terminated.
 * AI's could send or receive algorithms or code and add it to their own code
 
 ### Would have
-* It would be nice if the moons would orbit around their planet.
+* It would be nice if the satellites in orbit would actually have a orbit animation.
+* It would be nice if you could see which orbits you are connected to in your orbit.
 
 # Sitemap
 ![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/sitemap.png?raw=true)
