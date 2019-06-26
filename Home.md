@@ -1,7 +1,5 @@
 Welcome to the orbit-ai wiki!
 
-Welcome to the orbit-ai wiki!
-
 ![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/orbitai.png?)
 ###### A dating platform for faulty AIs, sentient stuff and broken things
 
