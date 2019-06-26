@@ -3,7 +3,8 @@
 A linter is a helper tool which helps you to find potential bugs, errors as well as stylistic errors. It also establishes a default style for other collaborators in the project. I've looked at a few linters to figure what's best for my own project.
 
 ## JS Lint
-![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/jslint.png?raw=true)
+![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/jslint.gif?raw=true)
+
 Js Lint is an old package created in 2002 by Douglas Crockford. The oldest linter in fact. He wanted to enforce, what was is his mind the good parts of javascript Lets get over some of the pros and cons.
 
 ### Pros
@@ -22,6 +23,7 @@ If you agree with Crockford these are the good parts of JS this is the tools for
 
 ## JS Hint
 ![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/jshint.png?raw=true)
+
 JS hint is a fork of Js Lint. Is was intended as a more configurable version of Js Lint. 
 
 ### Pros
@@ -39,6 +41,7 @@ It a more configurable version of JS Lint. If you liked that one, but want a bit
 
 ## JSCS
 ![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/jscs.png?raw=true)
+
 JSCS doesn't do anything unless you add a configuration file. Configurations aren't difficult to come by, because they can simply be downloaded form their own website and they come with a number of presets, such as jQuery coding styles. JSCS however is a coding style checker. It only catches errors related to code formatting. Not potential bugs and errors
 
 Pros
@@ -53,6 +56,7 @@ Cons
 
 ## EsLint
 ![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/eslint_logo.png?raw=true)
+
 EsLint is the most recent out of the above mentioned packages. Its design aimed to be easily extendable, comes with a large number of custom rules and it is easy to install plugins. Its output is concise and it shows you which rule is causing the error.
 
 ### Pros
@@ -76,6 +80,11 @@ Strings should always be written as double quotes. This makes them more distingu
 I'm using tabs for indentation. I've seen lots of other developers using 2 spaces, but that looks a bit messy to me. Using tabs makes the current scope more clear.
 
 ![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/eslint.png?raw=true)
+
+
+Errors are shown in my problems tab. They are clear and concise and it shows me where the error is located.
+
+![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/errors.png?raw=true)
 
 ## .envconfig
 ### package name: dotenv
