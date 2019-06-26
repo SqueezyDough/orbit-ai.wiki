@@ -13,4 +13,5 @@ Welcome to the orbit-ai wiki!
 7. [Linters, packages and tools](https://github.com/SqueezyDough/orbit-ai/wiki/Linters,-packages-and-tools)
 8. [My little workspace](https://github.com/SqueezyDough/orbit-ai/wiki/My-little-workspace)
 9. [Data Collection and ethics](https://github.com/SqueezyDough/orbit-ai/wiki/Data-collection-and-ethics)
+10. [Testing the matching algorithm](https://github.com/SqueezyDough/orbit-ai/wiki/Testing-the-matching-algorithm)
 10. [Sources](https://github.com/SqueezyDough/orbit-ai/wiki/Sources)
