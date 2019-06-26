@@ -13,6 +13,9 @@ I use the built-in terminal much more often, because I have everything at hand a
 ## Themes
 I've installed a custom theme for VS Code. I always use a dark mode for my editor, because it doesn't hurt my eyes, but the stock dark theme has quite a dull color scheme, so I've installed a prettier one. this one is called Ayu Dark.
 
+## Coloured brackets
+I've came across a package which makes matching brackets the same colour. This makes it more clear which bracket closes a function block.
+
 ## Font
 I've also looked at a new font. Ligconsolata-Regular has some nice ligatures. It transform the => sign into an actual arrow, among other things.
 
