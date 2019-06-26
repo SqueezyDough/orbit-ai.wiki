@@ -2,12 +2,12 @@
 When I search for a new connection, I first want to see its properties, so I can connect with other AIs with my preferred properties.
 
 # Moodboard
-![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/moodboard.png?raw=true)
+![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/moodboard.png?raw=true)
 
 I knew I wanted to have two different themes to highlight the two different stages. You start in the dark, but you can see one small light source in the distance. Once you've approached the light source, you notice you've entered sort of a honeymoon atmosphere, which is being presented as yellow and pink colours. 
 
 # Style tile
-![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/style_tile.png?raw=true)
+![](https://github.com/SqueezyDough/orbit-ai/blob/master/lib/upload/style_tile.png?raw=true)
 
 First, I've created two gradients which represent the dark and light colours from my moodboard. Then, I've picked some colours which accentuated the background colours, mainly red and orange with some earth-like tertiary colours.
 
