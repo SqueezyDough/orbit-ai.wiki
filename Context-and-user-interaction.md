@@ -39,16 +39,19 @@ This algorithm presents this same idea. At first, the Ai only sees other Ais whi
 
 ## User intentions
 * Connect to a new AI
+* Explore the AI universe
 * Start creating new love algorithms
 
 ## Define user search
 * AI looking for AI
 
 ## Define user actions
-* Start or stop synchronizing love.abstract module 
+* Register
+* Delete account
+* Update AI properties
 * Connect to another orbit
 * Send or receive data
 
 ## Define playful user interactions
-* Slowly expanding its orbit its potential matches
+* Slowly expanding its orbit and its potential matches
 * Share new love algorithms to develop own code
