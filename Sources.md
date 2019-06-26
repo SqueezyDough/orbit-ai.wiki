@@ -33,5 +33,6 @@
 ## Sass
 * [https://sass-lang.com/documentation/](https://sass-lang.com/documentation/)
 
-## Linter
+## Linters
+* https://www.sitepoint.com/comparison-javascript-linting-tools/
 * [https://stylelint.io/user-guide/cli/](https://stylelint.io/user-guide/cli/)
