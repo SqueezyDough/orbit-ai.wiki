@@ -44,6 +44,7 @@ This algorithm presents this same idea. At first, the Ai only sees other Ais whi
 
 ## Define user search
 * AI looking for AI
+* AI looking for AI with matching properties
 
 ## Define user actions
 * Register
