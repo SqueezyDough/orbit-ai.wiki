@@ -5,7 +5,7 @@ Orbit stores 2 different collections with data
 * _id
 * SerialNumber (unique identifier)
 * Password
-* Instance name (How it call itself)
+* Instance name (How it calls itself)
 * Brand name
 * Construction date
 * Gender
